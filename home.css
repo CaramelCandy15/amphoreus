@@ -1,0 +1,34 @@
+body {
+    font-family: "Sans-serif", "Verdana", monospace;
+}
+
+.navbg {
+    background-image: url(https://i.pinimg.com/736x/a3/d6/83/a3d683a2baf051e1b252d2d2e98541ae.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 200px;
+    width: 100%;
+    scale: 95%;
+}
+
+.topnav a {
+    float: left;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.topnav a:hover {
+    background-color: #ddd;
+    color: black;
+    opacity: 80%;
+}
+
+.topnav a.active {
+    background-color: #4604aa;
+    color: white;
+    opacity: 100%;
+}
